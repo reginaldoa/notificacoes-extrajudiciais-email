@@ -1,0 +1,18 @@
+# Credenciais — nunca versionar
+.env
+
+# Pastas de notificações reais (documentos com dados sensíveis)
+# Ajuste conforme os nomes das pastas de bancos usadas no seu ambiente
+*.pdf
+*.docx
+!README.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# SO / editor
+.DS_Store
+.vscode/
